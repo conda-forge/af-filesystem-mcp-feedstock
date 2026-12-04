@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: af-filesystem-mcp
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/af_filesystem_mcp/af_filesystem_mcp-${{ version }}.tar.gz
-  sha256: 43e28b35a128ee651515d8098c9d22c9544a2e213758b7bd6632681181cf53b0
+  sha256: 6b7a2e9ef50aa50e59ea2ea64855ea8756850bc6c6035d082a6be41e5678317e
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
